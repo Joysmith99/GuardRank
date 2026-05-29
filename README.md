@@ -65,31 +65,6 @@ Model parameters can be set by using a config file, and specify its file path at
 | `--c_enrropy`      | The entropy coefficient in the loss for the generator in EGRerank |
 | `--evaluator_path` | The path to the evaluator model ckpt when training the generator in EGRerank<br /> **PLEASE ATTENTION**: It's necessary to train the evaluator before generator |
 
-
-## Structure
-
-### Initial rankers
-DNN: a naive algorithm that directly train a multi-layer perceptron network with input labels (e.g., clicks).
-
-LambdaMART: the implementation of the LambdaMART model in <a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/MSR-TR-2010-82.pdf">*From RankNet to LambdaRank to LambdaMART: An Overview*</a>
-### Re-ranking algorithms
-DLCM: the implementation of the Deep Listwise Context Model in <a href="https://arxiv.org/pdf/1804.05936.pdf">*Learning a Deep Listwise Context Model for Ranking Refinement*</a>.
-
-PRM: the implementation of the Personalized Re-ranking Model in <a href="https://arxiv.org/pdf/1904.06813.pdf">*Personalized Re-ranking for Recommendation*</a>
-
-GSF: the implementation of the Groupwise Scoring Function in <a href="https://arxiv.org/pdf/1811.04415.pdf">*Learning Groupwise Multivariate Scoring Functions Using Deep Neural Networks*</a>.
-
-miDNN: the implementation of the miDNN model in <a href="https://www.ijcai.org/proceedings/2018/0518.pdf">*Globally Optimized Mutual Influence Aware Ranking in E-Commerce Search*</a>
-
-SetRank: the implementation of the SetRank model in <a href="https://arxiv.org/abs/1912.05891">*SetRank: Learning a Permutation-Invariant Ranking Model for Information Retrieval*</a>.
-
-Seq2Slate: the implementation of sequence-to-sequence model for re-ranking in <a href="https://arxiv.org/pdf/1810.02019.pdf">*Seq2Slate: Re-ranking and Slate Optimization with RNNs*</a>
-
-PIER: the inplementation of PIER in <a href="https://arxiv.org/pdf/2302.03487">*PIER: Permutation-Level Interest-Based End-to-End Re-ranking Framework in E-commerce*</a>
-
-EGRerank: the implementation of the Evaluator-Generator Reranking in <a href="https://arxiv.org/pdf/2003.11941.pdf">*AliExpress Learning-To-Rank: Maximizing Online Model Performance without Going Online*</a>
-
-
 ### Data
 
 We process two datasets, [Taobao](https://tianchi.aliyun.com/dataset/dataDetail?dataId=56) and [E-Commerce](https://github.com/rank2rec/rerank), containing user and item features with recommendation lists for the experimentation with personalized re-ranking. The details of processed datasets are summarized in the following table
